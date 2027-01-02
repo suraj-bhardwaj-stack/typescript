@@ -1,0 +1,12 @@
+{
+  "editor.inlineSuggest.enabled": false,
+  "chat.disableAIFeatures": true,
+  "editor.quickSuggestions": {
+    "other": "off",
+    "comments": "off",
+    "strings": "off"
+  },
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.wordBasedSuggestions": "off",
+  "editor.parameterHints.enabled": false
+}
